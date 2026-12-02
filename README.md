@@ -3,17 +3,24 @@
 <br/><br/>
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F7941D&center=true&vCenter=true&width=600&lines=I'm+Noura+Maher;Technology+Enthusiast;Problem+Solver;Builder+%7C+Continuous+Learner;Exploring+Technology+Through+Projects)](https://git.io/typing-svg)
 
+
+
 <p align="center">
   <a href="https://www.linkedin.com/in/nouramaherelamin/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117" />
   </a>
   <a href="https://github.com/nouramaherelamin">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
   </a>
   <a href="mailto:nouramaherelamin@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0D1117" />
+  </a>
+  <a href="https://www.youtube.com/@devnoura">
+    <img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000&labelColor=0D1117" />
   </a>
 </p>
+
+
 
 </div>
 
