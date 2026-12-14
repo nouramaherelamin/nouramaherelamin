@@ -22,7 +22,8 @@ I also build web applications with Django and Streamlit. In my weather forecasti
 ---
 
 ## 🛠️ Languages & Tools
-
+<div align="center">
+  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
@@ -40,6 +41,10 @@ I also build web applications with Django and Streamlit. In my weather forecasti
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
+![Top language](https://stats.pphat.top/languages?username=nouramaherelamin)
+<br/>
+
+</div>
 ---
 
 ## Featured Projects
@@ -52,3 +57,9 @@ I also build web applications with Django and Streamlit. In my weather forecasti
 - **[TIRAS Clothes Factory](https://github.com/nouramaherelamin/TIRAS-Clothes-Factory)** — Showcases a textile factory’s products and services through a responsive web catalog.
 
 [**Explore all repositories →**](https://github.com/nouramaherelamin?tab=repositories)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
