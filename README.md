@@ -11,15 +11,11 @@
 
 </div>
 
----
-
 ## 👩‍💻 Professional Summary
 
 I'm **Noura Maher**, a Computer Science and Information Systems student focused on **Data Analysis, Machine Learning, and AI-driven applications**.
 
 I work with Python and SQL to explore datasets, identify patterns, build predictive models, and communicate insights through interactive dashboards and visualizations. I also develop web applications using Django, Flask, React, and Vue.js, bringing analytical solutions into practical, user-facing applications.
-
----
 
 ## 🛠️ Technical Skills
 
@@ -53,8 +49,6 @@ I work with Python and SQL to explore datasets, identify patterns, build predict
 
 </div>
 
----
-
 ## 🚀 Featured Projects
 
 - **[Customer Churn Prediction](https://github.com/nouramaherelamin/Customer-Churn-Prediction)** — Machine learning models, churn prediction, and classification threshold analysis.
@@ -70,3 +64,8 @@ I work with Python and SQL to explore datasets, identify patterns, build predict
 </a>
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
