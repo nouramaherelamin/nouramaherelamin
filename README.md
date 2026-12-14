@@ -74,8 +74,6 @@ I work with Python and SQL to explore datasets, identify patterns, build predict
 
 ## 📊 GitHub Statistics
 
-<p align="center"><img src="https://stats.pphat.top/languages?username=nouramaherelamin" alt="Top Languages" width="48%" />&nbsp;<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nouramaherelamin&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" width="48%" /></p>
-
-<img src="https://ghstats.dev/api/card?username=nouramaherelamin&theme=midnight&hide=followers,streak,week,trend,avg,active_day,grade"
-     alt="GitHub Performance Statistics"
-     width="100%" />
+<div align="center">
+<img src="./assets/languages.dark.svg" width="49%" alt="Programming Languages" /><img src="./assets/repositories.dark.svg" width="49%" alt="Repository Activity" />
+</div>
