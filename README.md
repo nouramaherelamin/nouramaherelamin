@@ -70,10 +70,3 @@ I work with Python and SQL to explore datasets, identify patterns, build predict
 </a>
 </div>
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-<img src="./assets/languages.dark.svg" width="49%" alt="Programming Languages" /><img src="./assets/repositories.dark.svg" width="49%" alt="Repository Activity" />
-</div>
