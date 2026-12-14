@@ -11,13 +11,19 @@
 
 </div>
 
-## 👩‍💻 Professional Summary
+<h2>
+<img src="https://api.iconify.design/lucide/user-round.svg?color=%23C0C0C0" width="22"/>
+ Professional Summary
+</h2>
 
 I'm **Noura Maher**, a Computer Science and Information Systems student focused on **Data Analysis, Machine Learning, and AI-driven applications**.
 
 I work with Python and SQL to explore datasets, identify patterns, build predictive models, and communicate insights through interactive dashboards and visualizations. I also develop web applications using Django, Flask, React, and Vue.js, bringing analytical solutions into practical, user-facing applications.
 
-## 🛠️ Technical Skills
+<h2>
+<img src="https://api.iconify.design/lucide/code-2.svg?color=%2300B8FF" width="22"/>
+ Technical Expertise
+</h2>
 
 <div align="center">
 
@@ -49,7 +55,10 @@ I work with Python and SQL to explore datasets, identify patterns, build predict
 
 </div>
 
-## 🚀 Featured Projects
+<h2>
+<img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%23C0C0C0" width="22"/>
+ Featured Projects
+</h2>
 
 - **[Customer Churn Prediction](https://github.com/nouramaherelamin/Customer-Churn-Prediction)** — Machine learning models, churn prediction, and classification threshold analysis.
 - **[Online Retail Analytics](https://github.com/nouramaherelamin/Online_Retail_Analytics)** — Retail sales trends, customer behavior, and business intelligence.
