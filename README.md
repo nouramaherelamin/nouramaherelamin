@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1500&color=00B8FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Noura+Maher;Data+Analysis+%26+Machine+Learning;From+Data+to+Web+Applications" alt="Noura Maher • Data Analysis and Machine Learning" />
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1500&color=00B8FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Noura+Maher;Artificial+Intelligence+%26+Machine+Learning;Data+Engineering+%26+Analytics;From+Data+to+Intelligent+Solutions" alt="Noura Maher | AI, Machine Learning and Data Engineering" />
+</div>
+
+Computer Science & Information Systems Student | -- Specialization
+
 
 <p align="center">
 <a href="https://www.linkedin.com/in/nouramaherelamin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
@@ -16,9 +22,13 @@
  Professional Summary
 </h2>
 
-I'm **Noura Maher**, a Computer Science and Information Systems student focused on **Data Analysis, Machine Learning, and AI-driven applications**.
+I'm **Noura Maher**, a Computer Science and Information Systems student at the Egyptian Chinese University, specializing in------------.
 
-I work with Python and SQL to explore datasets, identify patterns, build predictive models, and communicate insights through interactive dashboards and visualizations. I also develop web applications using Django, Flask, React, and Vue.js, bringing analytical solutions into practical, user-facing applications.
+My technical interests span AI, Machine Learning, Data Analysis, Data Engineering, and Web Development.
+
+I work with Python and SQL to explore datasets, identify patterns, develop predictive models, and build data-driven solutions. I also develop web applications using Django, Flask, React, and other web technologies, turning analytical and intelligent solutions into practical, user-facing applications.
+
+I'm interested in combining data, intelligent systems, and software development to solve real-world problems.
 
 <h2>
 <img src="https://api.iconify.design/lucide/blocks.svg?color=%23C0C0C0" width="22"/>
