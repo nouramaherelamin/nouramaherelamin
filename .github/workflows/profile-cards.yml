@@ -13,16 +13,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v7
 
       - name: Generate Profile Cards
         uses: seijikohara/profile-cards-action@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: nouramaherelamin
-          cards: overview
+
+          cards: languages,repositories
+
+          layout: split
           output-dir: assets
+
           themes: dark
           palette: orange
+
+          language-limit: 6
+
           commit: true
+          commit-message: "chore(profile): update GitHub statistics cards [skip ci]"
