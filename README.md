@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1500&color=00B8FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Noura+Maher;Artificial+Intelligence+%26+Machine+Learning;Data+Engineering+%26+Analytics;From+Data+to+Intelligent+Solutions" alt="Noura Maher | AI, Machine Learning and Data Engineering" />
 </div>
 
-Computer Science & Information Systems Student | -- Specialization
+Computer Science & Information Systems Student | Data Science Specialization
 
 
 <p align="center">
@@ -22,7 +22,7 @@ Computer Science & Information Systems Student | -- Specialization
  Professional Summary
 </h2>
 
-I'm **Noura Maher**, a Computer Science and Information Systems student at the Egyptian Chinese University, specializing in------------.
+I'm **Noura Maher**, a Computer Science and Information Systems student at the Egyptian Chinese University, specializing in Data Science.
 
 My technical interests span AI, Machine Learning, Data Analysis, Data Engineering, and Web Development.
 
